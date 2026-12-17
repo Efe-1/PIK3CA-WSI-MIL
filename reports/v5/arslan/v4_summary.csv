@@ -1,0 +1,49 @@
+layer,ceiling,folds,pairs,median_image,median_ceiling,did_not_pass,pairs_ge50,did_not_pass_ge50
+all pairs (circular removed),H&E morphology only,random,739,0.6285679134,0.5581641184902054,0.3572395128552097,139,0.460431654676259
+all pairs (circular removed),H&E morphology only,site,739,0.6285679134,0.5527214094698756,0.3125845737483085,139,0.41007194244604317
+all pairs (circular removed),"+ molecular subtype, MSI",random,795,0.6235207804333333,0.7354951796669589,0.70062893081761,148,0.7567567567567568
+all pairs (circular removed),"+ molecular subtype, MSI",site,795,0.6235207804333333,0.7363060935285783,0.6817610062893081,148,0.7094594594594594
+all pairs (circular removed),"+ hypoxia, aneuploidy (no TMB)",random,795,0.6235207804333333,0.7422986267677802,0.7283018867924528,148,0.7905405405405406
+all pairs (circular removed),"+ hypoxia, aneuploidy (no TMB)",site,795,0.6235207804333333,0.742379743775683,0.7245283018867924,148,0.7905405405405406
+all pairs (circular removed),+ TMB,random,795,0.6235207804333333,0.7660897435897436,0.8666666666666667,148,0.8986486486486487
+all pairs (circular removed),+ TMB,site,795,0.6235207804333333,0.7687354929861743,0.8666666666666667,148,0.8918918918918919
+all pairs (circular removed) — hm-associated removed,H&E morphology only,random,336,0.609826039,0.5056280398277311,0.19642857142857142,85,0.2823529411764706
+all pairs (circular removed) — hm-associated removed,H&E morphology only,site,336,0.609826039,0.5006036178811943,0.16666666666666666,85,0.2235294117647059
+all pairs (circular removed) — hm-associated removed,"+ molecular subtype, MSI",random,392,0.6032529715,0.545917717743613,0.40816326530612246,94,0.6276595744680851
+all pairs (circular removed) — hm-associated removed,"+ molecular subtype, MSI",site,392,0.6032529715,0.5392721385891635,0.3647959183673469,94,0.5531914893617021
+all pairs (circular removed) — hm-associated removed,"+ hypoxia, aneuploidy (no TMB)",random,392,0.6032529715,0.5579325866489883,0.45918367346938777,94,0.6808510638297872
+all pairs (circular removed) — hm-associated removed,"+ hypoxia, aneuploidy (no TMB)",site,392,0.6032529715,0.5563683235371454,0.45153061224489793,94,0.6808510638297872
+all pairs (circular removed) — hm-associated removed,+ TMB,random,392,0.6032529715,0.6542058699071505,0.7346938775510204,94,0.851063829787234
+all pairs (circular removed) — hm-associated removed,+ TMB,site,392,0.6032529715,0.6463676693466229,0.7321428571428571,94,0.8404255319148937
+image significant (p_adj<0.05),H&E morphology only,random,246,0.6856832812,0.5784212626382461,0.21138211382113822,73,0.3561643835616438
+image significant (p_adj<0.05),H&E morphology only,site,246,0.6856832812,0.5691479550862582,0.17886178861788618,73,0.3150684931506849
+image significant (p_adj<0.05),"+ molecular subtype, MSI",random,251,0.6860502645666666,0.7993954124259457,0.7450199203187251,73,0.7808219178082192
+image significant (p_adj<0.05),"+ molecular subtype, MSI",site,251,0.6860502645666666,0.80018018018018,0.7330677290836654,73,0.7123287671232876
+image significant (p_adj<0.05),"+ hypoxia, aneuploidy (no TMB)",random,251,0.6860502645666666,0.8133318294608618,0.7729083665338645,73,0.8356164383561644
+image significant (p_adj<0.05),"+ hypoxia, aneuploidy (no TMB)",site,251,0.6860502645666666,0.8164062982401976,0.7689243027888446,73,0.821917808219178
+image significant (p_adj<0.05),+ TMB,random,251,0.6860502645666666,0.8258640120210368,0.8366533864541833,73,0.8767123287671232
+image significant (p_adj<0.05),+ TMB,site,251,0.6860502645666666,0.8260909090909092,0.8406374501992032,73,0.8767123287671232
+image significant (p_adj<0.05) — hm-associated removed,H&E morphology only,random,95,0.6798468756333333,0.5360987844877483,0.1368421052631579,44,0.20454545454545456
+image significant (p_adj<0.05) — hm-associated removed,H&E morphology only,site,95,0.6798468756333333,0.5220108695652173,0.12631578947368421,44,0.18181818181818182
+image significant (p_adj<0.05) — hm-associated removed,"+ molecular subtype, MSI",random,100,0.6842701914833333,0.6180656313179109,0.41,44,0.6590909090909091
+image significant (p_adj<0.05) — hm-associated removed,"+ molecular subtype, MSI",site,100,0.6842701914833333,0.6111395037444685,0.36,44,0.5454545454545454
+image significant (p_adj<0.05) — hm-associated removed,"+ hypoxia, aneuploidy (no TMB)",random,100,0.6842701914833333,0.6489921057582821,0.47,44,0.75
+image significant (p_adj<0.05) — hm-associated removed,"+ hypoxia, aneuploidy (no TMB)",site,100,0.6842701914833333,0.6428536719351372,0.45,44,0.7272727272727273
+image significant (p_adj<0.05) — hm-associated removed,+ TMB,random,100,0.6842701914833333,0.7024182997061419,0.61,44,0.8181818181818182
+image significant (p_adj<0.05) — hm-associated removed,+ TMB,site,100,0.6842701914833333,0.7023705625477186,0.61,44,0.8181818181818182
+"image significant, non-hypermutator cancers",H&E morphology only,random,76,0.6873065374999999,0.5403580127775375,0.11842105263157894,34,0.17647058823529413
+"image significant, non-hypermutator cancers",H&E morphology only,site,76,0.6873065374999999,0.5284091309189866,0.10526315789473684,34,0.14705882352941177
+"image significant, non-hypermutator cancers","+ molecular subtype, MSI",random,81,0.6877362055999999,0.5830534000408414,0.3333333333333333,34,0.6176470588235294
+"image significant, non-hypermutator cancers","+ molecular subtype, MSI",site,81,0.6877362055999999,0.5844594594594594,0.2962962962962963,34,0.5
+"image significant, non-hypermutator cancers","+ hypoxia, aneuploidy (no TMB)",random,81,0.6877362055999999,0.6053425566673474,0.4074074074074074,34,0.7058823529411765
+"image significant, non-hypermutator cancers","+ hypoxia, aneuploidy (no TMB)",site,81,0.6877362055999999,0.5864934396706972,0.38271604938271603,34,0.6764705882352942
+"image significant, non-hypermutator cancers",+ TMB,random,81,0.6877362055999999,0.6945319740500462,0.5679012345679012,34,0.7941176470588235
+"image significant, non-hypermutator cancers",+ TMB,site,81,0.6877362055999999,0.6914497834605073,0.5802469135802469,34,0.7941176470588235
+"image significant, non-hypermutator cancers — hm-associated removed",H&E morphology only,random,76,0.6873065374999999,0.5403580127775375,0.11842105263157894,34,0.17647058823529413
+"image significant, non-hypermutator cancers — hm-associated removed",H&E morphology only,site,76,0.6873065374999999,0.5284091309189866,0.10526315789473684,34,0.14705882352941177
+"image significant, non-hypermutator cancers — hm-associated removed","+ molecular subtype, MSI",random,81,0.6877362055999999,0.5830534000408414,0.3333333333333333,34,0.6176470588235294
+"image significant, non-hypermutator cancers — hm-associated removed","+ molecular subtype, MSI",site,81,0.6877362055999999,0.5844594594594594,0.2962962962962963,34,0.5
+"image significant, non-hypermutator cancers — hm-associated removed","+ hypoxia, aneuploidy (no TMB)",random,81,0.6877362055999999,0.6053425566673474,0.4074074074074074,34,0.7058823529411765
+"image significant, non-hypermutator cancers — hm-associated removed","+ hypoxia, aneuploidy (no TMB)",site,81,0.6877362055999999,0.5864934396706972,0.38271604938271603,34,0.6764705882352942
+"image significant, non-hypermutator cancers — hm-associated removed",+ TMB,random,81,0.6877362055999999,0.6945319740500462,0.5679012345679012,34,0.7941176470588235
+"image significant, non-hypermutator cancers — hm-associated removed",+ TMB,site,81,0.6877362055999999,0.6914497834605073,0.5802469135802469,34,0.7941176470588235

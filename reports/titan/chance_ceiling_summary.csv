@@ -1,0 +1,13 @@
+layer,class,pairs,ceiling_below_chance,share_below_chance,median_margin_vs_max,margin_vs_max_le_0.02
+all pairs,all,866,137,0.1581986143187067,-0.10962991598059885,733
+all pairs,phenotype explains,565,15,0.02654867256637168,-0.1583691670648193,565
+all pairs,indeterminate,285,112,0.3929824561403509,0.00931731104144895,158
+all pairs,beyond phenotype,16,10,0.625,-0.06797961972537647,10
+image significant,all,440,27,0.06136363636363636,-0.13845997768390483,368
+image significant,phenotype explains,306,0,0.0,-0.16588107828028342,306
+image significant,indeterminate,127,23,0.18110236220472442,0.022822822822822886,61
+image significant,beyond phenotype,7,4,0.5714285714285714,0.1251317562609241,1
+"significant, non-hypermutator",all,108,26,0.24074074074074073,0.037716138969323465,46
+"significant, non-hypermutator",phenotype explains,25,0,0.0,-0.06138763197586716,25
+"significant, non-hypermutator",indeterminate,76,22,0.2894736842105263,0.06893538574421304,20
+"significant, non-hypermutator",beyond phenotype,7,4,0.5714285714285714,0.1251317562609241,1

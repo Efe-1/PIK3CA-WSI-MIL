@@ -1,0 +1,38 @@
+﻿# Round 3 (all 943 patients, 5 folds of whole hospitals): Phikon + hospital centring.
+#   Each hospital's mean patch feature is subtracted (label-free; for a held-out hospital its own unlabelled
+#   slides give the mean, as a new hospital would do with a batch of its slides). Removes the stain/scanner
+#   offset that makes the hospital 98% predictable from the features.
+# Compared with configs/tcga_phikon.yaml (same folds); the only change is feature_centering.
+
+name: r3_allsitecv_center
+run_group: tcga/sitecv10
+split: allsitecv10
+data_dir: data/tcga_brca
+features_dir: library:phikon
+lazy_features: true
+feature_centering: site
+model:
+  architecture: AttentionMIL
+  hidden_dim: 512
+  attention_dim: 384
+  dropout: 0.25
+  attention_dropout: 0.0
+  gated: false
+training:
+  max_epochs: 50
+  patience: 10
+  early_stopping: inner_split
+  inner_val_fraction: 0.2
+  monitor: val_loss
+  learning_rate: 0.0001
+  weight_decay: 1.0e-05
+  optimizer: adam
+  class_weighting: true
+  standardize_features: false
+  patches_per_step: 4096
+  bags_per_step: 1
+  device: cuda
+seeds:
+- 2026
+- 2027
+- 2028

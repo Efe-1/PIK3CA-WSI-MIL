@@ -1,0 +1,38 @@
+# Settings of the TCGA-BRCA patch library (scripts/build_dataset.py, launcher 1_Build_Dataset.bat).
+# Changing anything under "patch" requires a NEW library folder (the library refuses mixed settings).
+
+project: TCGA-BRCA
+library: null                 # library folder, e.g. S:/PIK3CA-library or an external disk
+                              # null = the folder given with --library the first time (data/library_path.txt)
+catalogue: data/tcga_brca/gdc_slides.csv   # GDC slide list (file id, name, MD5, size, patient), made once
+download_dir: data/_downloads # temporary place of a downloaded slide (deleted after it is processed)
+download_workers: 4           # slides downloaded at the same time (GDC limits one connection to ~3 MB/s)
+keep_free_gb: 20              # never fill a disk beyond this much free space
+local_slide_dirs:             # slides already on this computer: used directly instead of downloading
+  - S:/sorted_images
+delete_local_after: true      # delete a local slide once it is safely in the library (MD5 = GDC, so it can
+                              # always be downloaded again); only inside local_slide_dirs
+keep_local_patients:          # never deleted: slides kept for attention heatmaps (3 WT + 3 MUT test patients)
+  - TCGA-A1-A0SP
+  - TCGA-A8-A079
+  - TCGA-A8-A09Z
+  - TCGA-AC-A3TM
+  - TCGA-AQ-A54O
+  - TCGA-C8-A12U
+
+sample_types: ["01"]          # 01 = primary tumour (06 = metastasis is excluded)
+slide_kinds: ["DX"]           # DX = diagnostic FFPE slide
+
+extractor: null               # null = patches only (features are computed later from the library JPEGs)
+                              # phikon = features computed while the slide is cut
+
+patch:
+  patch_size: 224             # pixels (Phikon input)
+  target_mpp: 0.5             # micrometres per pixel = 20x (the resolution Phikon was trained at)
+  min_tissue_fraction: 0.5    # a patch is kept if at least half of it is tissue
+  background_threshold: 235   # pixels brighter than this in all channels count as glass
+  jpeg_quality: 90            # JPEG quality, colour without subsampling (4:4:4). Measured on 2,400 patches:
+                              # ~30 KB/patch (~0.6 GB/slide), Phikon similarity to original pixels 0.997.
+                              # 4:2:0 subsampling would be smaller but drops similarity to 0.83: not used.
+  max_saved_patches: null     # only used when extractor is set: JPEGs kept per slide (seeded random subset);
+                              # features are always computed from every tissue patch. null = keep all.

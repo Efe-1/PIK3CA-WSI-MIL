@@ -1,0 +1,11 @@
+cancer,gene,n_pos,auc,ceil_with_tmb,circular_reason
+COAD,MSH6,22,0.6539829281,,MSI subtype / MSI status is caused by mismatch-repair gene loss
+COAD,POLE,29,0.6806229207333333,0.8264285714285714,POLE / HM-SNV subtype is defined by POLE mutation
+LGG,IDH1,655,0.7398460807,0.9550005318583128,"IDH subtype (IDHmut/IDHwt, G-CIMP) is defined by IDH1/IDH2 mutation"
+LGG,IDH2,34,0.7749554444000001,0.7397276151840046,"IDH subtype (IDHmut/IDHwt, G-CIMP) is defined by IDH1/IDH2 mutation"
+UCEC,MLH1,30,0.5247154080333334,0.8888680190333084,MSI subtype / MSI status is caused by mismatch-repair gene loss
+UCEC,MSH2,33,0.8000693962333334,0.9159100225456036,MSI subtype / MSI status is caused by mismatch-repair gene loss
+UCEC,MSH6,55,0.6119973545,0.9186349635639696,MSI subtype / MSI status is caused by mismatch-repair gene loss
+UCEC,PMS1,22,0.6900659646666666,0.8885398715337616,MSI subtype / MSI status is caused by mismatch-repair gene loss
+UCEC,PMS2,27,0.5847257031333334,0.8941375222288086,MSI subtype / MSI status is caused by mismatch-repair gene loss
+UCEC,POLE,69,0.5859165245666667,0.9077273756937366,POLE / HM-SNV subtype is defined by POLE mutation

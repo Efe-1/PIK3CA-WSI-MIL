@@ -1,0 +1,17 @@
+model,stratum,class,n_pairs,<50,50-100,>100
+linear,hypermutator,indeterminate,51,39,9,3
+linear,hypermutator,phenotype explains,281,224,52,5
+linear,non-hypermutator,beyond phenotype,7,2,3,2
+linear,non-hypermutator,indeterminate,76,48,18,10
+linear,non-hypermutator,phenotype explains,25,15,4,6
+linear,all,beyond phenotype,7,2,3,2
+linear,all,indeterminate,127,87,27,13
+linear,all,phenotype explains,306,239,56,11
+MLP,hypermutator,indeterminate,24,19,3,2
+MLP,hypermutator,phenotype explains,307,239,59,9
+MLP,non-hypermutator,beyond phenotype,10,3,6,1
+MLP,non-hypermutator,indeterminate,58,31,17,10
+MLP,non-hypermutator,phenotype explains,39,22,10,7
+MLP,all,beyond phenotype,10,3,6,1
+MLP,all,indeterminate,82,50,20,12
+MLP,all,phenotype explains,346,261,69,16

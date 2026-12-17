@@ -1,0 +1,51 @@
+{
+  "created_at": "2026-12-07T22:02:33.921433+00:00",
+  "design": "site-disjoint test + site-grouped stratified folds",
+  "test_sites": [
+    "A1",
+    "A8",
+    "AC",
+    "AQ",
+    "C8",
+    "LQ",
+    "OK",
+    "OL"
+  ],
+  "seed": 2026,
+  "folds": 5,
+  "fold_algorithm": "sklearn StratifiedGroupKFold(shuffle=True) on label, groups = site, patients sorted by id",
+  "counts": {
+    "fold_1": {
+      "patients": 141,
+      "mut": 48,
+      "sites": 1
+    },
+    "fold_2": {
+      "patients": 166,
+      "mut": 52,
+      "sites": 3
+    },
+    "fold_3": {
+      "patients": 148,
+      "mut": 47,
+      "sites": 5
+    },
+    "fold_4": {
+      "patients": 141,
+      "mut": 48,
+      "sites": 4
+    },
+    "fold_5": {
+      "patients": 157,
+      "mut": 47,
+      "sites": 5
+    },
+    "test": {
+      "patients": 190,
+      "mut": 62,
+      "sites": 8
+    }
+  },
+  "test_lock_sha256": "9c6c123c7f22089143c4e3e6816cd93b1b1e5927dbcff8d374af873293ccf7da",
+  "test_lock_algorithm": "sha256 over sorted 'patient_id<TAB>label<LF>' lines of the test partition"
+}

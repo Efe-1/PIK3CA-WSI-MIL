@@ -1,0 +1,8 @@
+{
+  "project": "TCGA-BRCA",
+  "source": "https://api.gdc.cancer.gov/files",
+  "queried_at": "2026-12-03T23:43:35.569122+00:00",
+  "slides": 1133,
+  "patients": 1062,
+  "total_bytes": 1158795315120
+}

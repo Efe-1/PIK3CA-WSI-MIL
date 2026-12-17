@@ -1,0 +1,11 @@
+quantity,estimate,ci_lo,ci_hi,n,n_mut,seeds,verdict
+real,0.633087633087633,0.5143327456358017,0.7395320592202971,103,37,,kestirme dis kohortta da suruyor
+proxy,0.6294021294021295,0.512946291771916,0.7407588597842834,103,37,,kestirme dis kohortta da suruyor
+ceiling,0.60995085995086,0.49484413693013435,0.7178565803565804,103,37,,kestirme dis kohortta da suruyor
+increment,-0.010851760851760761,-0.05720426495886059,0.03340245281034755,103,37,,kestirme dis kohortta da suruyor
+proxy_minus_real,-0.003685503685503577,-0.09581932773109243,0.07945755493751468,103,37,,kestirme dis kohortta da suruyor
+real_minus_ceiling,0.023136773136773092,-0.08148630169047237,0.13554622136833575,103,37,,kestirme dis kohortta da suruyor
+real_in_LumA,0.5796387520525451,0.41379310344827586,0.7368653461098398,50,21,,kestirme dis kohortta da suruyor
+proxy_in_LumA,0.6157635467980295,0.4551844137370453,0.7719298245614035,50,21,,kestirme dis kohortta da suruyor
+real_single_seed_mean,0.6299481299481301,,,103,37,0.629 / 0.633 / 0.628,kestirme dis kohortta da suruyor
+proxy_single_seed_mean,0.6283101283101283,,,103,37,0.624 / 0.628 / 0.633,kestirme dis kohortta da suruyor

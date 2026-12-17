@@ -1,0 +1,30 @@
+cancer,gene,histology,fusion_pos,share_of_fusions,share_in_cancer
+BLCA,ALK,Muscle invasive urothelial carcinoma (pT2 or above),1,1.0,0.9926289926289926
+BLCA,NTRK1,Muscle invasive urothelial carcinoma (pT2 or above),2,1.0,0.9926289926289926
+BRCA,NTRK2,Infiltrating Ductal Carcinoma,1,1.0,0.7144177449168208
+BRCA,NTRK3,"Other, specify",1,1.0,0.041589648798521256
+BRCA,RET,Infiltrating Ductal Carcinoma,1,1.0,0.7144177449168208
+COADREAD,NTRK3,Colon Adenocarcinoma,2,0.6666666666666666,0.8470319634703196
+COADREAD,NTRK3,Colon Mucinous Adenocarcinoma,1,0.3333333333333333,0.13926940639269406
+COADREAD,RET,Colon Adenocarcinoma,1,1.0,0.8470319634703196
+HNSC,NTRK2,Head & Neck Squamous Cell Carcinoma,1,1.0,0.9786407766990292
+HNSC,NTRK3,Head & Neck Squamous Cell Carcinoma,1,1.0,0.9786407766990292
+LUAD,ALK,Lung Adenocarcinoma,5,1.0,1.0
+LUAD,NTRK2,Lung Adenocarcinoma,1,1.0,1.0
+LUAD,RET,Lung Adenocarcinoma,2,1.0,1.0
+LUAD,ROS1,Lung Adenocarcinoma,7,1.0,1.0
+OV,RET,Serous Cystadenocarcinoma,1,1.0,1.0
+PAAD,NTRK1,Pancreas-Adenocarcinoma Ductal Type,1,1.0,0.8248587570621468
+PAAD,NTRK3,Pancreas-Adenocarcinoma Ductal Type,1,1.0,0.8248587570621468
+SKCM,ALK,Cutaneous Melanoma,2,1.0,1.0
+SKCM,NTRK1,Cutaneous Melanoma,1,1.0,1.0
+THCA,ALK,Thyroid Papillary Carcinoma - Classical/usual,4,1.0,0.710261569416499
+THCA,NTRK1,Thyroid Papillary Carcinoma - Classical/usual,5,0.8333333333333334,0.710261569416499
+THCA,NTRK1,other,1,0.16666666666666666,0.014084507042253521
+THCA,NTRK3,Thyroid Papillary Carcinoma - Classical/usual,5,0.8333333333333334,0.710261569416499
+THCA,NTRK3,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned),1,0.16666666666666666,0.2052313883299799
+THCA,RET,Thyroid Papillary Carcinoma - Classical/usual,28,0.8484848484848485,0.710261569416499
+THCA,RET,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned),4,0.12121212121212122,0.2052313883299799
+THCA,RET,other,1,0.030303030303030304,0.014084507042253521
+UCEC,ALK,Serous endometrial adenocarcinoma,1,0.5,0.20683111954459202
+UCEC,ALK,Endometrioid endometrial adenocarcinoma,1,0.5,0.7533206831119544

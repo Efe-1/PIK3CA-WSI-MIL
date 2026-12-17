@@ -1,0 +1,96 @@
+{
+  "run": "runs\\tcga\\main\\20261207-234329_tcga_phikon",
+  "n_development": 753,
+  "n_test": 190,
+  "missing_share": {
+    "ER": 0.05179282868525897,
+    "PR": 0.05312084993359894,
+    "HER2": 0.16600265604249667,
+    "histology": 0.0013280212483399733,
+    "pT": 0.0
+  },
+  "development": {
+    "clinical only": {
+      "auc": 0.6442965502741343,
+      "ci_low": 0.6029472509824815,
+      "ci_high": 0.6861266038847526
+    },
+    "image only": {
+      "auc": 0.6871067910918471,
+      "ci_low": 0.6458587531558143,
+      "ci_high": 0.7298918031770392
+    },
+    "clinical + image": {
+      "auc": 0.6810418722000291,
+      "ci_low": 0.6413804959160669,
+      "ci_high": 0.71969961256466
+    },
+    "delta_combined_vs_clinical": {
+      "delta": 0.03674532192589475,
+      "ci95": [
+        0.00949186878398546,
+        0.06553304543722865
+      ],
+      "p": 0.007
+    },
+    "delta_combined_vs_image": {
+      "delta": -0.0060649188918180386,
+      "ci95": [
+        -0.03712390483315319,
+        0.0233931847779977
+      ],
+      "p": 0.708
+    }
+  },
+  "test": {
+    "clinical only": {
+      "auc": 0.5453629032258065,
+      "ci_low": 0.46075903119868633,
+      "ci_high": 0.6298667614380079
+    },
+    "image only": {
+      "auc": 0.5793850806451613,
+      "ci_low": 0.4873844295434124,
+      "ci_high": 0.6686611059134203
+    },
+    "clinical + image": {
+      "auc": 0.5730846774193548,
+      "ci_low": 0.4862787203888029,
+      "ci_high": 0.6573067864949482
+    },
+    "delta_combined_vs_clinical": {
+      "delta": 0.027721774193548265,
+      "ci95": [
+        -0.015516318044354839,
+        0.07429605890202072
+      ],
+      "p": 0.233
+    },
+    "delta_combined_vs_image": {
+      "delta": -0.006300403225806495,
+      "ci95": [
+        -0.0661758736393239,
+        0.05810439560439533
+      ],
+      "p": 0.859
+    }
+  },
+  "coefficients": {
+    "age (years)": 0.0017455445135626136,
+    "ER: Negative (vs Positive)": -0.009070656344541095,
+    "ER: missing (vs Positive)": 0.001160603758787855,
+    "PR: Negative (vs Positive)": -0.009966218780716785,
+    "PR: missing (vs Positive)": 0.0009841053719594308,
+    "HER2: equivocal/other (vs Negative)": -0.0007434547838056452,
+    "HER2: missing (vs Negative)": 0.0005067015633792428,
+    "HER2: Positive (vs Negative)": -0.001591316131361623,
+    "histology: lobular (vs ductal)": 0.0044445784356045535,
+    "histology: Other, specify (vs ductal)": 0.0007909274055098372,
+    "histology: mixed (vs ductal)": 0.00233996649875183,
+    "histology: Mucinous Carcinoma (vs ductal)": -0.003482732284077622,
+    "pT: T1 (vs T2)": 0.002416300615552906,
+    "pT: T3 (vs T2)": -1.4407436660352553e-05,
+    "pT: T4 (vs T2)": 0.0006527049982875654,
+    "image model (logit p)": 0.011329670165130127
+  }
+}

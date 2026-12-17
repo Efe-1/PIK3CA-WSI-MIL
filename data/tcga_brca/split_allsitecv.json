@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-12-08T16:59:26.340868+00:00",
+  "design": "no test partition (all patients in the folds) + site-grouped stratified folds",
+  "test_sites": [],
+  "seed": 2026,
+  "folds": 5,
+  "fold_algorithm": "sklearn StratifiedGroupKFold(shuffle=True) on label, groups = site, patients sorted by id",
+  "counts": {
+    "fold_1": {
+      "patients": 185,
+      "mut": 61,
+      "sites": 5
+    },
+    "fold_2": {
+      "patients": 193,
+      "mut": 66,
+      "sites": 3
+    },
+    "fold_3": {
+      "patients": 186,
+      "mut": 56,
+      "sites": 8
+    },
+    "fold_4": {
+      "patients": 186,
+      "mut": 58,
+      "sites": 6
+    },
+    "fold_5": {
+      "patients": 193,
+      "mut": 63,
+      "sites": 4
+    }
+  },
+  "test_lock_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "test_lock_algorithm": "sha256 over sorted 'patient_id<TAB>label<LF>' lines of the test partition"
+}

@@ -1,0 +1,30 @@
+# MAIN CONFIG: Phikon features of the whole tissue, honest early stopping (inner_split).
+# Copy this file and change ONE thing for a new experiment. Every setting is listed with what it does.
+
+name: full_wd1e-2
+feature_set: phikon_full            # every tissue patch of each slide (~20-27 thousand per slide)
+
+model:                            # src/pik3ca_wsi_mil/model.py
+  architecture: AttentionMIL
+  hidden_dim: 512                 # size each 768-number patch vector is compressed to (first layer)
+  attention_dim: 384              # hidden size of the small network that scores each patch
+  dropout: 0.25                   # share of the 512 values randomly zeroed during training (against memorising)
+  attention_dropout: 0.0          # the same, inside the attention network (0 = none)
+  gated: false                    # true = gated attention (extra "gate" branch; often slightly better)
+
+training:                         # src/pik3ca_wsi_mil/trainer.py
+  max_epochs: 50                  # an epoch = every training patient seen once
+  patience: 10                    # stop after this many epochs without improvement
+  early_stopping: inner_split      # val_fold (old, optimistic) | inner_split | fixed
+  inner_val_fraction: 0.2         # inner_split only: share of the training patients held out to choose the epoch
+  monitor: val_loss               # val_loss | val_auc: what "best epoch" means
+  learning_rate: 1.0e-4           # step size of each weight update
+  weight_decay: 1.0e-2            # pulls weights towards zero (against memorising)
+  optimizer: adam                 # adam | adamw
+  class_weighting: true           # MUT errors count n_WT/n_MUT (~2.2) times, since MUT is the smaller class
+  standardize_features: false     # z-score each feature with training-patient statistics
+  patches_per_step: 4096          # each step sees a new random 4096 of the patient's patches (augmentation, faster); evaluation uses all
+  bags_per_step: 1                # patients per weight update (gradient accumulation)
+  device: cuda
+
+seeds: [2026, 2027, 2028]         # the whole cross-validation is repeated with each seed

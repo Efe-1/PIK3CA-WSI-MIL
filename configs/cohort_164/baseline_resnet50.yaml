@@ -1,0 +1,30 @@
+# Baseline: exactly the settings of the WSI-Research-Platform runs (extractor comparison, 2026-10-18).
+# Copy this file and change ONE thing for a new experiment. Every setting is listed with what it does.
+
+name: baseline_resnet50
+feature_set: resnet50_512_s42      # folder under data/features/: which patch features (ResNet-50, 512 patches/slide)
+
+model:                            # src/pik3ca_wsi_mil/model.py
+  architecture: AttentionMIL
+  hidden_dim: 512                 # size each 2048-number patch vector is compressed to (first layer)
+  attention_dim: 384              # hidden size of the small network that scores each patch
+  dropout: 0.25                   # share of the 512 values randomly zeroed during training (against memorising)
+  attention_dropout: 0.0          # the same, inside the attention network (0 = none)
+  gated: false                    # true = gated attention (extra "gate" branch; often slightly better)
+
+training:                         # src/pik3ca_wsi_mil/trainer.py
+  max_epochs: 50                  # an epoch = every training patient seen once
+  patience: 10                    # stop after this many epochs without improvement
+  early_stopping: val_fold        # val_fold (old, optimistic) | inner_split | fixed
+  inner_val_fraction: 0.2         # inner_split only: share of the training patients held out to choose the epoch
+  monitor: val_loss               # val_loss | val_auc: what "best epoch" means
+  learning_rate: 1.0e-4           # step size of each weight update
+  weight_decay: 1.0e-5            # pulls weights towards zero (against memorising)
+  optimizer: adam                 # adam | adamw
+  class_weighting: true           # MUT errors count n_WT/n_MUT (~2.2) times, since MUT is the smaller class
+  standardize_features: false     # z-score each feature with training-patient statistics
+  patches_per_step: null          # null = all patches; N = new random N patches per patient at every step
+  bags_per_step: 1                # patients per weight update (gradient accumulation)
+  device: cuda
+
+seeds: [2026, 2027, 2028]         # the whole cross-validation is repeated with each seed

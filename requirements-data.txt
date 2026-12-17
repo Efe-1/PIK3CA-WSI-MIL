@@ -1,0 +1,3 @@
+# extra packages for scripts/data/fetch_external.py only (not needed by reproduce.py)
+rdata>=0.11      # tcgabiolinks: reads TCGAbiolinks R/sysdata.rda
+idc-index>=0.8   # idc: NCI Imaging Data Commons slide index and download

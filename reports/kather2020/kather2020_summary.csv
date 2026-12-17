@@ -1,0 +1,25 @@
+layer,ceiling,folds,pairs,median_image,median_ceiling,did_not_pass,pairs_ge50,did_not_pass_ge50
+all pairs,H&E morphology only,site,251,0.55,0.5012979094076654,0.36254980079681276,77,0.35064935064935066
+all pairs,H&E morphology only,random,251,0.55,0.5051325702694871,0.4103585657370518,77,0.4025974025974026
+all pairs,"+ molecular subtype, MSI",site,277,0.544,0.5299606815203145,0.6101083032490975,87,0.5977011494252874
+all pairs,"+ molecular subtype, MSI",random,277,0.544,0.5347169257846877,0.6534296028880866,87,0.632183908045977
+all pairs,"+ hypoxia, aneuploidy (no TMB)",site,279,0.544,0.5752924325614706,0.7383512544802867,88,0.7272727272727273
+all pairs,"+ hypoxia, aneuploidy (no TMB)",random,279,0.544,0.5824955872369314,0.7491039426523297,88,0.7727272727272727
+all pairs,+ TMB,site,279,0.544,0.6765013774104683,0.9175627240143369,88,0.9318181818181818
+all pairs,+ TMB,random,279,0.544,0.6808794466403163,0.9283154121863799,88,0.9431818181818182
+"Kather detectable (FDR<0.05, AUC>0.5)",H&E morphology only,site,47,0.661,0.5241442622950819,0.0425531914893617,28,0.03571428571428571
+"Kather detectable (FDR<0.05, AUC>0.5)",H&E morphology only,random,47,0.661,0.5358084613155607,0.0851063829787234,28,0.10714285714285714
+"Kather detectable (FDR<0.05, AUC>0.5)","+ molecular subtype, MSI",site,47,0.661,0.6762579055059523,0.6170212765957447,28,0.6428571428571429
+"Kather detectable (FDR<0.05, AUC>0.5)","+ molecular subtype, MSI",random,47,0.661,0.6856026785714284,0.6808510638297872,28,0.6785714285714286
+"Kather detectable (FDR<0.05, AUC>0.5)","+ hypoxia, aneuploidy (no TMB)",site,47,0.661,0.7363057884652571,0.7446808510638298,28,0.75
+"Kather detectable (FDR<0.05, AUC>0.5)","+ hypoxia, aneuploidy (no TMB)",random,47,0.661,0.7363725852097945,0.8085106382978723,28,0.8214285714285714
+"Kather detectable (FDR<0.05, AUC>0.5)",+ TMB,site,47,0.661,0.7790907103825137,0.8297872340425532,28,0.8928571428571429
+"Kather detectable (FDR<0.05, AUC>0.5)",+ TMB,random,47,0.661,0.7796206235920756,0.8723404255319149,28,0.9285714285714286
+"detectable, non-hypermutator (no CRC/STAD)",H&E morphology only,site,24,0.657,0.5281845990486183,0.08333333333333333,15,0.06666666666666667
+"detectable, non-hypermutator (no CRC/STAD)",H&E morphology only,random,24,0.657,0.5351797115304302,0.125,15,0.13333333333333333
+"detectable, non-hypermutator (no CRC/STAD)","+ molecular subtype, MSI",site,24,0.657,0.5631254394382792,0.2916666666666667,15,0.3333333333333333
+"detectable, non-hypermutator (no CRC/STAD)","+ molecular subtype, MSI",random,24,0.657,0.5724025931609151,0.375,15,0.4
+"detectable, non-hypermutator (no CRC/STAD)","+ hypoxia, aneuploidy (no TMB)",site,24,0.657,0.6792075258725648,0.5833333333333334,15,0.6
+"detectable, non-hypermutator (no CRC/STAD)","+ hypoxia, aneuploidy (no TMB)",random,24,0.657,0.6753879407431977,0.625,15,0.6666666666666666
+"detectable, non-hypermutator (no CRC/STAD)",+ TMB,site,24,0.657,0.713127138464621,0.75,15,0.8666666666666667
+"detectable, non-hypermutator (no CRC/STAD)",+ TMB,random,24,0.657,0.7091382854195398,0.75,15,0.8666666666666667

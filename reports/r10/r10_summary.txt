@@ -1,0 +1,2 @@
+run 20261209-235043_tcga_hoptimus; patients 943 (MUT 304); RPPA 768; purity 886; PTEN CNA 920; PTEN deep deletion 48; pathway-altered WT 116; clean WT 523; helical 91; kinase 116
+pre-stated reading: neither A nor B: residual = phenotype / purity / hospital remnant

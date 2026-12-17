@@ -1,0 +1,73 @@
+sheet,layer,ceiling,folds,pairs,median_image,median_ceiling,did_not_pass
+pancancer,all pairs,H&E morphology only,site,94,0.66035,0.5211446323841382,0.11702127659574468
+pancancer,all pairs,H&E morphology only,random,94,0.66035,0.5290267837090887,0.1276595744680851
+pancancer,all pairs,"+ molecular subtype, MSI",site,101,0.6538,0.5446290997138454,0.33663366336633666
+pancancer,all pairs,"+ molecular subtype, MSI",random,101,0.6538,0.5626496061278671,0.3564356435643564
+pancancer,all pairs,"+ hypoxia, aneuploidy (no TMB)",site,104,0.6537,0.587522936302658,0.38461538461538464
+pancancer,all pairs,"+ hypoxia, aneuploidy (no TMB)",random,104,0.6537,0.5935183342968757,0.41346153846153844
+pancancer,all pairs,+ TMB,site,104,0.6537,0.6933826447205227,0.7307692307692307
+pancancer,all pairs,+ TMB,random,104,0.6537,0.6984506935828165,0.7307692307692307
+pancancer,significant (lower CI > 0.5),H&E morphology only,site,87,0.6675,0.5231178608515057,0.10344827586206896
+pancancer,significant (lower CI > 0.5),H&E morphology only,random,87,0.6675,0.532329564356515,0.10344827586206896
+pancancer,significant (lower CI > 0.5),"+ molecular subtype, MSI",site,93,0.6634,0.5596424010217114,0.34408602150537637
+pancancer,significant (lower CI > 0.5),"+ molecular subtype, MSI",random,93,0.6634,0.5730140186915886,0.3548387096774194
+pancancer,significant (lower CI > 0.5),"+ hypoxia, aneuploidy (no TMB)",site,94,0.66445,0.601456085384287,0.4148936170212766
+pancancer,significant (lower CI > 0.5),"+ hypoxia, aneuploidy (no TMB)",random,94,0.66445,0.6047385937918115,0.425531914893617
+pancancer,significant (lower CI > 0.5),+ TMB,site,94,0.66445,0.702128757115239,0.7553191489361702
+pancancer,significant (lower CI > 0.5),+ TMB,random,94,0.66445,0.7125744908244908,0.7446808510638298
+pancancer,"significant, non-hypermutator",H&E morphology only,site,72,0.6698,0.5184809230327538,0.1111111111111111
+pancancer,"significant, non-hypermutator",H&E morphology only,random,72,0.6698,0.5239018697155539,0.09722222222222222
+pancancer,"significant, non-hypermutator","+ molecular subtype, MSI",site,78,0.66545,0.5354936710883061,0.24358974358974358
+pancancer,"significant, non-hypermutator","+ molecular subtype, MSI",random,78,0.66545,0.556206893100041,0.24358974358974358
+pancancer,"significant, non-hypermutator","+ hypoxia, aneuploidy (no TMB)",site,79,0.6675,0.5797856536502547,0.3291139240506329
+pancancer,"significant, non-hypermutator","+ hypoxia, aneuploidy (no TMB)",random,79,0.6675,0.5866532258064516,0.31645569620253167
+pancancer,"significant, non-hypermutator",+ TMB,site,79,0.6675,0.6878160511363637,0.7088607594936709
+pancancer,"significant, non-hypermutator",+ TMB,random,79,0.6675,0.6972631541115584,0.6962025316455697
+targeted,all pairs,H&E morphology only,site,22,0.65635,0.5469136486716155,0.2727272727272727
+targeted,all pairs,H&E morphology only,random,22,0.65635,0.5625858676415263,0.2727272727272727
+targeted,all pairs,"+ molecular subtype, MSI",site,24,0.6453500000000001,0.6265236187689853,0.375
+targeted,all pairs,"+ molecular subtype, MSI",random,24,0.6453500000000001,0.6193819585741069,0.375
+targeted,all pairs,"+ hypoxia, aneuploidy (no TMB)",site,24,0.6453500000000001,0.6458083442411174,0.5
+targeted,all pairs,"+ hypoxia, aneuploidy (no TMB)",random,24,0.6453500000000001,0.6363458890842633,0.5
+targeted,all pairs,+ TMB,site,24,0.6453500000000001,0.7320786930587728,0.7083333333333334
+targeted,all pairs,+ TMB,random,24,0.6453500000000001,0.720590941984492,0.7083333333333334
+targeted,significant (lower CI > 0.5),H&E morphology only,site,20,0.6680999999999999,0.5469136486716155,0.25
+targeted,significant (lower CI > 0.5),H&E morphology only,random,20,0.6680999999999999,0.5625858676415263,0.25
+targeted,significant (lower CI > 0.5),"+ molecular subtype, MSI",site,21,0.6647,0.6313062472695501,0.38095238095238093
+targeted,significant (lower CI > 0.5),"+ molecular subtype, MSI",random,21,0.6647,0.6250327653997378,0.38095238095238093
+targeted,significant (lower CI > 0.5),"+ hypoxia, aneuploidy (no TMB)",site,21,0.6647,0.6560902577264464,0.42857142857142855
+targeted,significant (lower CI > 0.5),"+ hypoxia, aneuploidy (no TMB)",random,21,0.6647,0.6437208141731722,0.42857142857142855
+targeted,significant (lower CI > 0.5),+ TMB,site,21,0.6647,0.7294633516772013,0.6666666666666666
+targeted,significant (lower CI > 0.5),+ TMB,random,21,0.6647,0.7271121835081547,0.6666666666666666
+targeted,"significant, non-hypermutator",H&E morphology only,site,13,0.6647,0.5198445799023277,0.15384615384615385
+targeted,"significant, non-hypermutator",H&E morphology only,random,13,0.6647,0.532329564356515,0.15384615384615385
+targeted,"significant, non-hypermutator","+ molecular subtype, MSI",site,14,0.65635,0.5265308149043046,0.21428571428571427
+targeted,"significant, non-hypermutator","+ molecular subtype, MSI",random,14,0.65635,0.5583673918822311,0.21428571428571427
+targeted,"significant, non-hypermutator","+ hypoxia, aneuploidy (no TMB)",site,14,0.65635,0.5723379339230767,0.2857142857142857
+targeted,"significant, non-hypermutator","+ hypoxia, aneuploidy (no TMB)",random,14,0.65635,0.5997761198827769,0.2857142857142857
+targeted,"significant, non-hypermutator",+ TMB,site,14,0.65635,0.6878673931677161,0.6428571428571429
+targeted,"significant, non-hypermutator",+ TMB,random,14,0.65635,0.7012081365632554,0.6428571428571429
+both,all pairs,H&E morphology only,site,115,0.6581,0.5231178608515057,0.14782608695652175
+both,all pairs,H&E morphology only,random,115,0.6581,0.532329564356515,0.1565217391304348
+both,all pairs,"+ molecular subtype, MSI",site,124,0.6520999999999999,0.5550961451430718,0.3387096774193548
+both,all pairs,"+ molecular subtype, MSI",random,124,0.6520999999999999,0.5711735408997978,0.3548387096774194
+both,all pairs,"+ hypoxia, aneuploidy (no TMB)",site,127,0.6506,0.5944994961370507,0.4015748031496063
+both,all pairs,"+ hypoxia, aneuploidy (no TMB)",random,127,0.6506,0.5970554447862886,0.4251968503937008
+both,all pairs,+ TMB,site,127,0.6506,0.6947496947496947,0.7244094488188977
+both,all pairs,+ TMB,random,127,0.6506,0.7041269841269842,0.7244094488188977
+both,significant (lower CI > 0.5),H&E morphology only,site,106,0.66755,0.525379203977901,0.1320754716981132
+both,significant (lower CI > 0.5),H&E morphology only,random,106,0.66755,0.5368390461112504,0.1320754716981132
+both,significant (lower CI > 0.5),"+ molecular subtype, MSI",site,113,0.6634,0.567075493612079,0.34513274336283184
+both,significant (lower CI > 0.5),"+ molecular subtype, MSI",random,113,0.6634,0.577972972972973,0.35398230088495575
+both,significant (lower CI > 0.5),"+ hypoxia, aneuploidy (no TMB)",site,114,0.66445,0.6061460973278201,0.41228070175438597
+both,significant (lower CI > 0.5),"+ hypoxia, aneuploidy (no TMB)",random,114,0.66445,0.6096888751622275,0.42105263157894735
+both,significant (lower CI > 0.5),+ TMB,site,114,0.66445,0.7054753758888379,0.7368421052631579
+both,significant (lower CI > 0.5),+ TMB,random,114,0.66445,0.7142244106699751,0.7280701754385965
+both,"significant, non-hypermutator",H&E morphology only,site,84,0.66955,0.5184809230327538,0.11904761904761904
+both,"significant, non-hypermutator",H&E morphology only,random,84,0.66955,0.5239018697155539,0.10714285714285714
+both,"significant, non-hypermutator","+ molecular subtype, MSI",site,91,0.6634,0.5349532710280374,0.23076923076923078
+both,"significant, non-hypermutator","+ molecular subtype, MSI",random,91,0.6634,0.5557972226869666,0.23076923076923078
+both,"significant, non-hypermutator","+ hypoxia, aneuploidy (no TMB)",site,92,0.66545,0.5733902089344889,0.31521739130434784
+both,"significant, non-hypermutator","+ hypoxia, aneuploidy (no TMB)",random,92,0.66545,0.5895331248083542,0.30434782608695654
+both,"significant, non-hypermutator",+ TMB,site,92,0.66545,0.6872587426477125,0.6956521739130435
+both,"significant, non-hypermutator",+ TMB,random,92,0.66545,0.6976087995237137,0.6847826086956522

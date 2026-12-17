@@ -1,0 +1,33 @@
+# Request #7c: r7c_er (scripts/analysis/make_r7bc.py).
+# Identical to 20261208-210722_tcga_phikon/config.yaml except data_dir, name, run_group.
+name: r7c_er_phikon
+run_group: tcga/r7c_proxy
+split: allsitecv10
+data_dir: data/tcga_brca_r7/r7c_er
+features_dir: library:phikon
+lazy_features: true
+model:
+  architecture: AttentionMIL
+  hidden_dim: 512
+  attention_dim: 384
+  dropout: 0.25
+  attention_dropout: 0.0
+  gated: false
+training:
+  max_epochs: 50
+  patience: 10
+  early_stopping: inner_split
+  inner_val_fraction: 0.2
+  monitor: val_loss
+  learning_rate: 0.0001
+  weight_decay: 1.0e-05
+  optimizer: adam
+  class_weighting: true
+  standardize_features: false
+  patches_per_step: 4096
+  bags_per_step: 1
+  device: cuda
+seeds:
+- 2026
+- 2027
+- 2028

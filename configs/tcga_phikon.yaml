@@ -1,0 +1,34 @@
+﻿# WHOLE TCGA-BRCA COHORT (950 patients): same model and training as phikon_full (the 164-patient main
+# config); only the data change. Needs the patch library (1_Build_Dataset.bat) to be finished.
+
+name: tcga_phikon
+run_group: tcga/sitecv10            # runs/tcga/sitecv10/<time>_<name>
+split: allsitecv10                  # data_dir/split_allsitecv10.csv: ALL 943 patients, 10 folds of whole hospitals (each model trains on ~90%)
+data_dir: data/tcga_brca            # labels.csv + split.csv of the whole cohort (scripts/build_labels.py, make_split.py)
+features_dir: library:phikon        # <patch library>/features/phikon (every tissue patch of each slide)
+lazy_features: true                 # read features from disk when needed (~30 GB: more than the RAM)
+
+model:                            # src/pik3ca_wsi_mil/model.py
+  architecture: AttentionMIL
+  hidden_dim: 512                 # size each 768-number patch vector is compressed to (first layer)
+  attention_dim: 384              # hidden size of the small network that scores each patch
+  dropout: 0.25                   # share of the 512 values randomly zeroed during training (against memorising)
+  attention_dropout: 0.0          # the same, inside the attention network (0 = none)
+  gated: false                    # true = gated attention (extra "gate" branch; often slightly better)
+
+training:                         # src/pik3ca_wsi_mil/trainer.py
+  max_epochs: 50                  # an epoch = every training patient seen once
+  patience: 10                    # stop after this many epochs without improvement
+  early_stopping: inner_split      # val_fold (old, optimistic) | inner_split | fixed
+  inner_val_fraction: 0.2         # inner_split only: share of the training patients held out to choose the epoch
+  monitor: val_loss               # val_loss | val_auc: what "best epoch" means
+  learning_rate: 1.0e-4           # step size of each weight update
+  weight_decay: 1.0e-5            # pulls weights towards zero (against memorising)
+  optimizer: adam                 # adam | adamw
+  class_weighting: true           # MUT errors count n_WT/n_MUT (~2.2) times, since MUT is the smaller class
+  standardize_features: false     # z-score each feature with training-patient statistics
+  patches_per_step: 4096          # each step sees a new random 4096 of the patient's patches (augmentation, faster); evaluation uses all
+  bags_per_step: 1                # patients per weight update (gradient accumulation)
+  device: cuda
+
+seeds: [2026, 2027, 2028]         # the whole cross-validation is repeated with each seed

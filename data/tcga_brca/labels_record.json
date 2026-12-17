@@ -1,0 +1,46 @@
+{
+  "created_at": "2026-12-07T20:16:28.686588+00:00",
+  "rule": "pik3ca_mutcalls_v1",
+  "gene": "PIK3CA",
+  "mutations_file": "data\\tcga_brca\\mutations_72d3e90f66b2.txt",
+  "mutations_sha256": "72d3e90f66b27718912fa5081a896dfb2d949a8ff8abb04228142e9ca9303d06",
+  "mutations_snapshot": "mutations_72d3e90f66b2.txt",
+  "catalogue": "gdc_slides.csv",
+  "read": {
+    "rows": 1108,
+    "studies": {
+      "brca_tcga": 1108
+    },
+    "sample_types": {
+      "01": 1101,
+      "06": 7
+    },
+    "primary_samples": 1101,
+    "conflicting_samples": []
+  },
+  "unusable_slides": [
+    "TCGA-OL-A5RU-01Z-00-DX1.A48CAF2D-9310-4611-B27D-400F3A324607.svs",
+    "TCGA-OL-A5RV-01Z-00-DX1.920AC243-1DAC-4854-BEB6-1CBCC950F26B.svs",
+    "TCGA-OL-A5RW-01Z-00-DX1.E16DE8EE-31AF-4EAF-A85F-DB3E3E2C3BFF.svs",
+    "TCGA-OL-A5RX-01Z-00-DX1.15A0D4F4-2744-4D44-8883-27FF83D9C824.svs",
+    "TCGA-OL-A5RY-01Z-00-DX1.AE4E9D74-FC1C-4C1E-AE6D-5DF38899BBA6.svs",
+    "TCGA-OL-A5RZ-01Z-00-DX1.6394C05E-1C34-4F4B-8859-F5E961E7EFF9.svs",
+    "TCGA-OL-A5S0-01Z-00-DX1.49A7AC9D-C186-406C-BA67-2D73DE82E13B.svs"
+  ],
+  "patients": 1101,
+  "eligible": 943,
+  "MUT": 304,
+  "WT": 639,
+  "excluded": {
+    "label_not_profiled:not_profiled_for_mutations": 124,
+    "no_eligible_slide:no_primary_diagnostic_slide": 26,
+    "label_uncertain:synonymous_variants_only": 1,
+    "no_eligible_slide:slide_without_resolution_mpp": 7
+  },
+  "sites": 26,
+  "check_against_data_labels_csv": {
+    "compared": 164,
+    "label_mismatches": [],
+    "no_longer_eligible": []
+  }
+}
